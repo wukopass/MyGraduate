@@ -1,11 +1,13 @@
 # MyGraduate
 
-一个较早期的 Java Web/毕业设计工程，采用传统 WAR 部署方式，整合 Spring、Spring MVC、JPA、MyBatis、Shiro、Redis、RabbitMQ 和 ZooKeeper 等组件。
+传统 Java Web 毕业设计工程，采用 WAR 部署。
+
+## 技术与模块
+
+Spring、Spring MVC、JPA、MyBatis、PageHelper、Druid；Shiro 认证授权；MySQL、Redis、RabbitMQ；ZooKeeper/Curator/Dubbo；Jackson、文件上传和 WebService。根 pom 统一管理大量历史依赖，src/main 包含 Web、数据访问、权限和基础设施代码。
 
 ## 构建
 
-```bash
-mvn clean package
-```
+    mvn clean package
 
-构建产物为 WAR 包，需要部署到兼容的 Servlet 容器。项目依赖和配置均为历史版本，首次恢复时建议先检查数据库、缓存、消息队列及注册中心配置。
+产物部署到 Servlet 容器。恢复前确认 JDK、Tomcat、数据库、Redis、RabbitMQ 和 ZooKeeper 的兼容性，并逐项补齐配置。
